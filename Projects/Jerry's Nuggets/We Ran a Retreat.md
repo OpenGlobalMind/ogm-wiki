@@ -12,17 +12,22 @@ date posted:
 
 ![[PXL_20261128_174904175.jpg]]
 
-You probably haven't heard of [Camp Namanu](https://www.campnamanu.com/); you're more likely to have heard of the [Camp Fire Girls of America](https://en.wikipedia.org/wiki/Camp_Fire_(organization)), which eventually morphed into the coed Camp Fire. Normally, Namanu hosts up to 350 kids at a time as a full-featured summer camp, an hour east of Portland. 
+You probably haven't heard of [Camp Namanu](https://www.campnamanu.com/); you're more likely to have heard of the [Camp Fire Girls of America](https://en.wikipedia.org/wiki/Camp_Fire_(organization)), a response to the Boy Scouts that eventually morphed into the coed Camp Fire. Normally, Namanu hosts up to 350 kids at a time as a full-featured summer camp, an hour east of Portland. 
 
-Recently, 40 of us took over Camp Namanu for a weekend retreat with no agenda, a format I invented in 1996, then ran more or less annually until 2014. It being off-season, the Camp was lush and soggy. Most of us stayed in dorm-style cabins with bunks; one adventured to sleep in an open-air treehouse overlooking the Sandy River. 
+Recently, 40 of us took over Camp Namanu for a weekend retreat with no agenda, a format I invented in 1996, then ran more or less annually until 2014. It being off-season, the Camp was lush and soggy. Most of us stayed in dorm-style cabins with bunks; one adventured to sleep in an open-air treehouse overlooking the Sandy River, and loved it. 
 
-Our conversational topics came from everyone participating, and ranged from the unavoidable how to live well in an AI-crazy world to tktktk. 
-
-![[PXL_20261128_154727084.jpg]]
+Our conversational topics came from everyone participating, and ranged from the unavoidable how to live well in an AI-crazy world, to how to "citizen," magic realism from Finland, equine leadership lessons, the power of just sitting and listening, and the Japanese professor that Yoda was named after. As a mostly heads-first group, we also spent time listening to (feeling into?) our bodies' reactions. 
 
 ![[PXL_20261128_162010485.jpg]]
 
 ![[PXL_20261128_155424996~2.jpg]]
+
+
+![[1000058615.jpeg]]
+
+![[1000058614.jpeg]]
+
+![[1000058613.jpeg]]
 
 ![[PXL_20261128_225740713.jpg]]
 
