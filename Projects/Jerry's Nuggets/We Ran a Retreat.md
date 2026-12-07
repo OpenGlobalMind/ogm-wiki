@@ -14,9 +14,9 @@ date posted:
 
 You probably haven't heard of [Camp Namanu](https://www.campnamanu.com/); you're more likely to have heard of the [Camp Fire Girls of America](https://en.wikipedia.org/wiki/Camp_Fire_(organization)), which eventually morphed into the coed Camp Fire. Normally, Namanu hosts up to 350 kids at a time as a full-featured summer camp, an hour east of Portland. 
 
-Recently, 40 of us took over Camp Namanu for a weekend retreat with no agenda, a format I invented in 1996, then ran more or less annually until 2014. 
+Recently, 40 of us took over Camp Namanu for a weekend retreat with no agenda, a format I invented in 1996, then ran more or less annually until 2014. It being off-season, the Camp was lush and soggy. Most of us stayed in dorm-style cabins with bunks; one adventured to sleep in an open-air treehouse overlooking the Sandy River. 
 
-Our conversational topics came from everyone participating, and ranged from how to live well in an AI-crazy world to tktktk. It being off-season, the Camp was lush and soggy. Most of us stayed in dorm-style cabins with bunks; one adventured to sleep in an open-air treehouse overlooking the Sandy River. 
+Our conversational topics came from everyone participating, and ranged from the unavoidable how to live well in an AI-crazy world to tktktk. 
 
 ![[PXL_20261128_154727084.jpg]]
 
