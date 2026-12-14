@@ -4,6 +4,36 @@ A regrouping of [[The Queue]] into threads, drafted 11 Nov 2026 for Jerry to cor
 
 Front door: [[Pull on This Thread]] is already drafted as the starting page that points into these threads.
 
+## Maps as meeting places (new series, Dec 2026)
+
+Four posts on conceptual maps as boundary objects for humans and AIs, planned with Claude on 13 Dec 2026. Titles are Claude's placeholders. The thesis grows from post to post until post 4 states it in full: maps are meeting places for our thinking together. Builds on the "Maps as boundary objects" seeds below and the August outline in [[Next_Posts_Discussion_Outline]].
+
+1. [[Do Not Erase]] 
+2. [[Lost in the Stack]] 
+3. [[The Dolmetscher]] 
+4. [[Meeting Places]] 
+
+The three maps:
+
+- [Planning board](https://claude.ai/artifact/WM45G74LxwXHeZr22JdyEX): the working map for writing the posts, with Jerry's hand sketch of 13 Dec 2026
+- [Issue map](https://claude.ai/artifact/7pZAhrvwKpBbsuZB77C5Rx): Claude's left-to-right version of the argument
+- [Synthesis](https://claude.ai/artifact/DM9mysNQgZbVVyEtsJSUDd): Jerry's geometry with Claude's labels, meant to be shareable
+
+Separate post in the queue: a follow-up to "Persistence: An Appreciation" (2010).
+
+## Maps as boundary objects
+
+New thinking, not yet in The Queue. The whiteboard photo: the map a group makes together is the thing worth keeping, for people talking with people and with AIs. Named as a possible draw for backers and clients.
+
+- [[Every Link Is a Decision]] (posted)
+- [[Sangeet and Jerry Talk Mapping]] (posted)
+- [[Why Hasn’t Software Solved Collaboration]] (started, 229 words)
+- [[My Seer Map]] (stub)
+- Seed: the photo of the whiteboard at the end of the meeting
+- Seed: frustration with graphic recording, where a topic is only pixels
+- Seed: levels of map persistence (evanescent, temporary, era-marking)
+- Seed: reply to Maggie Appleton's Planning with Agents
+
 ## Next up
 
 1. **A strategy for this moment** (inside Politics and democracy): the reframed Kayfabe, OODA, DARVO post and its companions.
@@ -23,19 +53,6 @@ Overtly political, tuned to the next two years, offered humbly as one view among
 - Third post: other people's ideas that are fantastic, sending attention their way. Jerry to name them
 
 Jerry sees this triplet as the cluster for the current moment and the first thing to produce. Order decided 11 Nov: the Kayfabe post first, other people's ideas second, Design from Trust last. The punchline Jerry wants: there are bad actors, and you don't have to play their game; you defuse it, and try to turn bad actors into good ones. Open: whether the antidotes go in the first post or the third.
-
-## Maps as boundary objects
-
-New thinking, not yet in The Queue. The whiteboard photo: the map a group makes together is the thing worth keeping, for people talking with people and with AIs. Named as a possible draw for backers and clients.
-
-- [[Every Link Is a Decision]] (posted)
-- [[Sangeet and Jerry Talk Mapping]] (posted)
-- [[Why Hasn’t Software Solved Collaboration]] (started, 229 words)
-- [[My Seer Map]] (stub)
-- Seed: the photo of the whiteboard at the end of the meeting
-- Seed: frustration with graphic recording, where a topic is only pixels
-- Seed: levels of map persistence (evanescent, temporary, era-marking)
-- Seed: reply to Maggie Appleton's Planning with Agents
 
 ## Mycelia make great metaphors
 
