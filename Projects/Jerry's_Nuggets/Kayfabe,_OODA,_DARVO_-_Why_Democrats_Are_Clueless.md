@@ -12,6 +12,8 @@ date posted:
  (draft) 
 *The US Left and the media don't know what hit them.*  
 
+> **Plan (Dec 2026):** This draft gets reworked into one standalone post, outside any series, that does two jobs. It's the post for readers who want to defuse Trump and MAGA strategies (working idea: "understand these terms first"), and it's the Trump-era addendum to the pure nuggets [[Kayfabe]], [[OODA]], [[DARVO]] and the new fourth, [[Loyalty Tests]]. Those nuggets define each move with examples outside the Trump episode; this post reframes the same four nuggets, NeoBook-style, to show them working together in the Trump movement. [[Snip! - Democracy|Snip!: Democracy]] summarizes it and links here. To rework: add loyalty tests as the fourth move; make the tone an offering, one view among many, aimed at tactics and leaders rather than followers; use "defuse" rather than "neutralize," in line with the punchline (you don't have to play their game; you defuse it, and try to turn bad actors into good ones); and retitle away from "Democrats are clueless." The 2020 "Trump's favorite tactics" videos linked below are source material.
+
 I'm deeply concerned for the American Left. I'm afraid it has little clue what game is afoot. Progressives keep bringing knives to gunfights. 
 
 Actually, that's the wrong analogy, because it seems to suggest that knives are too wimpy a weapon, that Lefties need to up the violence to win. As you'll see, figuring out a winning strategy isn't simple at all, but it almost certainly doesn't involve cranking up the hatred, lies, and violence. 

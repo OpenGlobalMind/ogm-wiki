@@ -1,8 +1,19 @@
 {
   "type": "nugget",
   "status": "idea",
-  "format": null,
-  "topic": null,
+  "format": "post",
+  "topic": [
+    "Maps",
+    "Boundary Objects",
+    "CHI"
+  ],
   "queue_order": null,
-  "date posted": null
+  "date posted": null,
+  "recorded": false,
+  "handed_off": false,
+  "edited": false,
+  "text_ready": false,
+  "published": false,
+  "findable": false,
+  "brain_linked": false
 }
