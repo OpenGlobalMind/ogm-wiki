@@ -4,9 +4,17 @@ A regrouping of [[The Queue]] into threads, drafted 11 Nov 2026 for Jerry to cor
 
 Front door: [[Pull on This Thread]] is already drafted as the starting page that points into these threads.
 
+## Next up
+
+1. [[#Maps as meeting places (new series, Dec 2026)|Maps as meeting places]]: record all four before Christmas, then publish about every three days from 2 Jan 2027, so two are out before the San Francisco trip (5–28 Jan) and two arrive in its first week. Send each person the relevant post just before meeting them.
+2. [[#The Snip! Series (new series, Dec 2026)|The Snip! Series]]: record during the trip, along with the [[Kayfabe]], [[OODA]], [[DARVO]] and [[Loyalty Tests]] nuggets (see [[#Politics and democracy|Politics and democracy]]).
+3. [[#Mycelia make great metaphors|Mycelia make great metaphors]]: after the trip; the facts are already checked.
+
+Every post runs through the [[Recording and Publishing Checklist]].
+
 ## Maps as meeting places (new series, Dec 2026)
 
-Four posts on conceptual maps as boundary objects for humans and AIs, planned with Claude on 13 Dec 2026. Titles are Claude's placeholders. The thesis grows from post to post until post 4 states it in full: maps are meeting places for our thinking together. Builds on the "Maps as boundary objects" seeds below and the August outline in [[Next_Posts_Discussion_Outline]].
+Four posts on conceptual maps as boundary objects for humans and AIs, planned with Claude on 13 Dec 2026. Titles are Claude's placeholders. The thesis grows from post to post until post 4 states it in full: maps are meeting places for our thinking together. Builds on the maps nuggets and seeds below and the August outline in [[Next_Posts_Discussion_Outline]].
 
 1. [[Do Not Erase]] 
 2. [[Lost in the Stack]] 
@@ -21,40 +29,53 @@ The three maps:
 
 Separate post in the queue: a follow-up to "Persistence: An Appreciation" (2010).
 
-## Maps as boundary objects
+### Other maps nuggets and seeds
 
-New thinking, not yet in The Queue. The whiteboard photo: the map a group makes together is the thing worth keeping, for people talking with people and with AIs. Named as a possible draw for backers and clients.
+The earlier "Maps as boundary objects" thread, now feeding the series above. The whiteboard photo: the map a group makes together is the thing worth keeping, for people talking with people and with AIs. Named as a possible draw for backers and clients. Where a post's notes already use one, the post is named.
 
-- [[Every Link Is a Decision]] (posted)
+- [[Every Link Is a Decision]] (posted; referenced in The Dolmetscher)
 - [[Sangeet and Jerry Talk Mapping]] (posted)
-- [[Why Hasn’t Software Solved Collaboration]] (started, 229 words)
+- [[Why Hasn’t Software Solved Collaboration]] (started, 229 words; referenced in Lost in the Stack)
 - [[My Seer Map]] (stub)
-- Seed: the photo of the whiteboard at the end of the meeting
-- Seed: frustration with graphic recording, where a topic is only pixels
-- Seed: levels of map persistence (evanescent, temporary, era-marking)
-- Seed: reply to Maggie Appleton's Planning with Agents
+- Seed: the photo of the whiteboard at the end of the meeting (opening image of Do Not Erase; returns in Meeting Places)
+- Seed: frustration with graphic recording, where a topic is only pixels (in Lost in the Stack)
+- Seed: levels of map persistence (evanescent, temporary, era-marking) (in Lost in the Stack and Meeting Places)
+- Seed: reply to Maggie Appleton's Planning with Agents (in Lost in the Stack and The Dolmetscher)
 
-## Next up
+## Snip!
 
-1. **A strategy for this moment** (inside Politics and democracy): the reframed Kayfabe, OODA, DARVO post and its companions.
-2. **Mycelia make great metaphors**: six posts, each pulling in two or three freestanding nuggets.
+How things fell apart. Beat one of the Snip! / Mend / Rethinking arc in the project briefing; the book's working title is now *Snip! • Stitch • Fix*.
 
-Standing reminder for every fungal nugget and post: end with what it means for how we think, share, metabolize and crystallize new ideas together into collective hybrid intelligence. That closing line is also the bridge to the maps thread.
+### The Snip! Series (new series, Dec 2026)
 
-### A strategy for this moment
+Nine posts planned with Claude on 19 Dec 2026, which together draft the Snip! section of the book. [[Snip! Series]] is the contents page; the [plan doc](https://claude.ai/artifact/8YUkT1SSuQVZYsYFAou8GD) holds each post's notes, decisions and parked questions. All nine are stubs with their plan notes inside.
 
-Overtly political, tuned to the next two years, offered humbly as one view among many. The Kayfabe post was left unfinished because its tone was "I know this and you don't"; the reframe is an offering, with the three concepts as freestanding nuggets.
+1. [[Snip! - Finance|Snip!: Finance]]
+2. [[The Five Snip!s]]
+3. [[Snip! - Looking Back|Snip!: Looking Back]]
+4. [[What's a Snip!|What's a Snip!?]]
+5. [[Snip! - Community|Snip!: Community]]
+6. [[Snip! - School|Snip!: School]]
+7. [[Snip! - Democracy|Snip!: Democracy]]
+8. [[What's not a Snip!|What's not a Snip!?]]
+9. [[Snip! - The Larger Thesis|Snip!: The Larger Thesis]]
 
-- [[Kayfabe, OODA, DARVO - Why Democrats Are Clueless]] (drafted; to be reframed and probably retitled)
-	- [[Kayfabe]]
-	- [[OODA]]
-	- [[DARVO]]
-- Second post: what else to do, with Design from Trust offered as one possible answer. Jerry's worry: it could read as egoistic, and DfT is not yet explained enough to land. Possible bridges already in the folder: [[Not Naïve Trust]], [[Be Undefended, Not Defenseless]], [[Assume Good Faith]]
-- Third post: other people's ideas that are fantastic, sending attention their way. Jerry to name them
+### Other Snip! nuggets
 
-Jerry sees this triplet as the cluster for the current moment and the first thing to produce. Order decided 11 Nov: the Kayfabe post first, other people's ideas second, Design from Trust last. The punchline Jerry wants: there are bad actors, and you don't have to play their game; you defuse it, and try to turn bad actors into good ones. Open: whether the antidotes go in the first post or the third.
+Where one feeds a post in the series, the post is named.
+
+- [[Snip and the Origins of the Global Financial Crisis]] (drafted, 5224 words; source for posts 1–3)
+- [[That Troubling Word, "Consumer"]] (stub; feeds Snip!: Community)
+- [[The Creator’s Dilemma]] (started, 242 words)
+- [[We Separated Work, Play and Learning]] (stub; feeds Snip!: School)
+- [[Brands Are Trapped]] (stub)
+- [[Diagnosing the Youth Anxiety Crisis]] (started, 124 words)
+- [[The Hidden Curriculum of School]] (posted; feeds Snip!: School)
+- [[Can We Mend Democracy]] (stub; takes what Snip!: Democracy leaves out, and gives Snip!: The Larger Thesis its forward look)
 
 ## Mycelia make great metaphors
+
+Standing reminder for every fungal nugget and post: end with what it means for how we think, share, metabolize and crystallize new ideas together into collective hybrid intelligence. That closing line is also the bridge to the maps thread.
 
 Six posts in the style of the Kayfabe post: each is a page in Jerry's voice that pulls in two or three freestanding nuggets. [[Fabulous Fungal Metaphors]] is the contents page. Facts for every nugget are in [[Fungal Metaphors - Science Check]]. Post names below are working labels, not titles.
 
@@ -85,19 +106,6 @@ Later, not part of this burst:
 - [[Joy and Jerry Discuss The Big Fungus]] (old Zoom recording; post once The Big Fungus is described; a Call Cleanup job)
 - [[The Fungus Manifesto]] (overlaps other writing; may not end up a page)
 - [[The Noosphere]]
-
-## Snip!
-
-How things fell apart. Beat one of the Snip! / Mend / Rethinking arc in the project briefing.
-
-- [[Snip and the Origins of the Global Financial Crisis]] (drafted, 5224 words)
-- [[That Troubling Word, "Consumer"]] (stub)
-- [[The Creator’s Dilemma]] (started, 242 words)
-- [[We Separated Work, Play and Learning]] (stub)
-- [[Brands Are Trapped]] (stub)
-- [[Diagnosing the Youth Anxiety Crisis]] (started, 124 words)
-- [[The Hidden Curriculum of School]] (posted)
-- [[Can We Mend Democracy]] (stub)
 
 ## We have trust backwards
 
@@ -245,7 +253,11 @@ Beat three (Rethinking) of the arc.
 ## Politics and democracy
 
 - [[This Is Not Democracy]] (posted)
-- [[Kayfabe, OODA, DARVO - Why Democrats Are Clueless]] (drafted, 415 words)
+- [[Kayfabe, OODA, DARVO - Why Democrats Are Clueless]] (drafted, 415 words; to be reframed and probably retitled)
+	- [[Kayfabe]]
+	- [[OODA]]
+	- [[DARVO]]
+	- [[Loyalty Tests]] (stub)
 - [[Trump II Is Teaching a Masters Class in Rethinking Constraints]] (stub)
 - [[An Antifragile Sense of Nation]] (started, 81 words)
 - [[Interpreting the 2024 US Election]] (stub)
@@ -253,6 +265,13 @@ Beat three (Rethinking) of the arc.
 - [[Can We Mend Democracy]] (stub)
 - [[Lessons from Anarchism]] (stub)
 - [[Sitting with the Enemy]] (stub)
+
+Kayfabe, OODA and DARVO also feed [[Snip! - Democracy|Snip!: Democracy]]. Ideas kept from the earlier "A strategy for this moment" cluster, which was tuned to a moment that has passed:
+
+- Tone: an offering, one view among many, never "I know this and you don't."
+- A post on what else to do, with Design from Trust as one possible answer. Jerry's worry: it could read as egoistic, and DfT is not yet explained enough to land. Possible bridges: [[Not Naïve Trust]], [[Be Undefended, Not Defenseless]], [[Assume Good Faith]]
+- A post sending attention to other people's fantastic ideas. Jerry to name them
+- The punchline: there are bad actors, and you don't have to play their game; you defuse it, and try to turn bad actors into good ones.
 
 ## Names for how we think together
 

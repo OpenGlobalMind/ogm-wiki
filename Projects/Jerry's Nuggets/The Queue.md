@@ -33,6 +33,7 @@ The list of upcoming posts, in expected time sequence. They move around. And I [
 
 ---
 **UPCOMING:**
+- [[2026 Retrospective]]
 - [[Kayfabe, OODA, DARVO - Why Democrats Are Clueless]] 
 - [[Will GenAI Survive Capitalism]]? (contains multiple) 
 - [[Will Capitalism Survive GenAI]]? 

@@ -16,9 +16,9 @@ Describing these levels is itself a post. It belongs in the Books and NeoBooks c
 
 ### Book: Snip! and Design from Trust
 
-Simple and short. Not exhaustive, not academic.
+Simple and short. Not exhaustive, not academic. Working title as of Dec 2026: *Snip! • Stitch • Fix*.
 
-- Cluster: Snip!
+- Cluster: Snip! — now drafted as the nine-post [[Snip! Series]], which becomes the book's first section
 - Cluster: We have trust backwards
 
 ### Book: from cyborg to collective hybrid intelligence
