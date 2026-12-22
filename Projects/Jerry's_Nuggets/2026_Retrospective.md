@@ -12,9 +12,13 @@ published: false
 
 # 2026 Retrospective
  (draft) 
-*As I curated it in my Brain.* 
+*As I curated this past year in my Brain.* 
 
+2026 was pretty action-packed, no? There was a football World Cup, weather complications from El Niño, a strange and breath-taking Tesla flying-car demo, the disappearance of mathematics as a profession (or maybe not?), Ukraine's successful Operation Vivaldi, a third Gulf War, the revival of moviegoing, and oh — generative AI ate more of the world. 
 
+What stuck out for you? How will you remember the year? 
+
+This video cherry-picks some of the bigger events that dotted the year, from my perspective. If you'd like to jump ahead and browse on your own, click [here](https://bra.in/3p694Q). 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/PZtbqJoHpKY?si=N3Zkr_GXsHky4bsN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
