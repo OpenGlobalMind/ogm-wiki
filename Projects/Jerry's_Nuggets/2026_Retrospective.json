@@ -1,11 +1,13 @@
 {
   "type": "nugget",
-  "status": "idea",
+  "status": "done",
   "format": null,
-  "topic": null,
+  "topic": [
+    "Jerry's Brain"
+  ],
   "queue_order": null,
-  "date posted": null,
-  "recorded": false,
-  "edited": false,
-  "published": false
+  "date posted": "2026-12-21",
+  "recorded": true,
+  "edited": true,
+  "published": true
 }

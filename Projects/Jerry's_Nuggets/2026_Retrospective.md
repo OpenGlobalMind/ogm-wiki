@@ -1,17 +1,18 @@
 ---
-type: nugget 
-status: idea 
-format: 
-topic: 
-queue_order: 
-date posted:
-recorded: false 
-edited: false 
-published: false
+type: nugget
+status: done
+format:
+topic:
+  - Jerry's Brain
+queue_order:
+date posted: 2026-12-21
+recorded: true
+edited: true
+published: true
 ---
 
 # 2026 Retrospective
- (draft) 
+ 
 *As I curated this past year in my Brain.* 
 
 2026 was pretty action-packed, no? There was a football World Cup, weather complications from El Niño, a strange and breath-taking Tesla flying-car demo, the disappearance of mathematics as a profession (or maybe not?), Ukraine's successful Operation Vivaldi, a third Gulf War, the revival of moviegoing, and oh — generative AI ate more of the world. 
@@ -75,4 +76,4 @@ All those kinds of things I track in my Brain, as you can see from the tour I ju
 May 2027 be a much more positive year than 2026 was, and may all your wishes for 2027 come true. Thanks for watching!
 
 --- 
-This article is cross-posted on Substack [here](), Medium [here]() and LinkedIn [here](). It's also [here]() in [[Jerry's Brain|my Brain]]. 
+This article is cross-posted on Substack [here](https://rethinkconstraints.substack.com/p/2026-retrospective) and LinkedIn [here](https://www.linkedin.com/pulse/2026-retrospective-jerry-michalski-c54lc/). It's also [here](https://bra.in/8pRZWy) in [[Jerry's Brain|my Brain]]. 

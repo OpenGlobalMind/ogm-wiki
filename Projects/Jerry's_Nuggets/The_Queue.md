@@ -30,10 +30,10 @@ The list of upcoming posts, in expected time sequence. They move around. And I [
 - [[How Much Are We Adapting to AI]]? (done) 
 - [[Three Reasons Why TheBrain 15 Is a Big Deal]] (done) 
 - [[Three Decades of Connections]] (done)
+- [[2026 Retrospective]] (done)
 
 ---
 **UPCOMING:**
-- [[2026 Retrospective]]
 - [[Kayfabe, OODA, DARVO - Why Democrats Are Clueless]] 
 - [[Will GenAI Survive Capitalism]]? (contains multiple) 
 - [[Will Capitalism Survive GenAI]]? 
