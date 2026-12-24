@@ -37,6 +37,8 @@ The list of upcoming posts, in expected time sequence. They move around. And I [
 **UPCOMING:**
 - [[Do Not Erase]] 
 - [[That Chat Is Lost in the Stack]] 
+- [[If Maps Could Talk]] 
+- [[Maps as Meeting Places]] 
 - [[Kayfabe, OODA, DARVO - Why Democrats Are Clueless]] 
 - [[Will GenAI Survive Capitalism]]? (contains multiple) 
 - [[Will Capitalism Survive GenAI]]? 

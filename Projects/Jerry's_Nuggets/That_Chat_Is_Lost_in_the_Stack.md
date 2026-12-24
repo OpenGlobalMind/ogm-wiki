@@ -34,10 +34,12 @@ Start with the pain everyone who uses AI knows: scrolling a long list of chat ti
 
 - **Reply to Maggie Appleton.** [Planning with Agents: Divided Worlds, Boundary Objects, and Thicker Interfaces](https://maggieappleton.com/planning-agents) ([in the Brain](https://bra.in/3pdkxJ)). Her image of people and agents looking at each other through a keyhole, and her point that planning today is all walls of text. Amplify it from the mapmaker's side, and respond to her post directly rather than just tagging her.
 - **Graphic recording.** When a drawing at a conference references a topic like income inequality, it's just pixels in an image. In the Brain, the same topic connects to all the best Jerry has found on it. That's the difference between a picture of a map and a map.
-- **[4 Levels of Persistence (via Significance)](https://bra.in/4j4Z9g):** ephemera, temporary things, memorable things, permanent memories. Significance decides how long something should last. A Kanban board is temporary; an Open Space wall climbs the levels once it's photographed and turned into proceedings.
+- **[[4 Levels of Persistence]]:** now its own Nugget, transcluded below. A Kanban board is temporary; an Open Space wall climbs the levels once it's photographed and turned into proceedings.
 - **Drowning in the info-torrent.** The pressure that makes persistence matter: more than anyone can hold in mind.
 - **[[Why Hasn’t Software Solved Collaboration]]** (started, 229 words): the Writely co-creator's point that conversations get disconnected from the documents they're about, and his "Project Hero" who keeps a project organized. Fold it in here, or finish it and link to it.
 - **Lucy Suchman:** [plans are best viewed as a weak resource for ad hoc activity](https://bra.in/3jow8Y). Maps work the same way: resources for thinking, not scripts.
+
+![[4 Levels of Persistence]]
 
 ## Close
 
