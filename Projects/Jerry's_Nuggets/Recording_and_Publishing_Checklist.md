@@ -8,7 +8,7 @@ Owners: **Jerry**, **Jenn**, **Claude**. Steps marked (Jenn) are hers by default
 
 ## 1. Pick (Jerry, 2 minutes)
 
-- [ ] Take the next post from a series list: [[Snip! Series]], or Maps as meeting places in [[Threads]]. Pick before the recording day, not during it.
+- [ ] Take the next post from a series list: [[Snip! Series]], or [[Maps as Meeting Places (series)]]. Pick before the recording day, not during it.
 
 ## 2. Prep (Jerry, 10 minutes)
 

@@ -20,7 +20,7 @@ brain_linked: false
  (draft) 
 *Maps as meeting places, part 1.* 
 
-Notes and inspiration for writing and recording. Part 1 of 4 in the series at the top of [[Threads]]. Next: [[Lost in the Stack]].
+Notes and inspiration for writing and recording. Part 1 of 4 in [[Maps as Meeting Places (series)]]. Next: [[That Chat Is Lost in the Stack]].
 
 ## The one idea
 
