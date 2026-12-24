@@ -16,11 +16,11 @@ published: false
 findable: false
 brain_linked: false
 ---
-# Lost in the Stack
+# That Chat is Lost in the Stack
  (draft) 
 *Maps as meeting places, part 2.* 
 
-Notes and inspiration for writing and recording. Part 2 of 4 in the series at the top of [[Threads]]. Previous: [[Do Not Erase]]. Next: [[The Dolmetscher]].
+Notes and inspiration for writing and recording. Part 2 of 4 in [[Maps as Meeting Places (series)]]. Previous: [[Do Not Erase]]. Next: [[If Maps Could Talk]].
 
 ## The one idea
 

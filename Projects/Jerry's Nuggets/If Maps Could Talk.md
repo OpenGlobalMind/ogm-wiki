@@ -16,11 +16,11 @@ published: false
 findable: false
 brain_linked: false
 ---
-# The Dolmetscher
+# If Maps Could Talk (now they can)
  (draft) 
 *Maps as meeting places, part 3.* 
 
-Notes and inspiration for writing and recording. Part 3 of 4 in the series at the top of [[Threads]]. Previous: [[Lost in the Stack]]. Next: [[Meeting Places]].
+Notes and inspiration for writing and recording. Part 3 of 4 in [[Maps as Meeting Places (series)]]. Previous: [[That Chat Is Lost in the Stack]]. Next: [[Maps as Meeting Places]].
 
 ## The one idea
 

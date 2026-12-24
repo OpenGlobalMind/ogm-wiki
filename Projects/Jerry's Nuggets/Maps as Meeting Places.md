@@ -18,9 +18,9 @@ brain_linked: false
 ---
 # Maps as Meeting Places
  (draft) 
-*Maps as meeting places, part 4: the closer.* 
+*Part 4: the closer.* 
 
-Notes and inspiration for writing and recording. Part 4 of 4 in the series at the top of [[Threads]]. Previous: [[The Dolmetscher]]. Keep this one short enough to forward.
+Notes and inspiration for writing and recording. Part 4 of 4 in [[Maps as Meeting Places (series)]]. Previous: [[If Maps Could Talk]]. Keep this one short enough to forward.
 
 ## The one idea
 

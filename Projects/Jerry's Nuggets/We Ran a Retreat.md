@@ -7,7 +7,7 @@ queue_order:
 date posted:
 ---
 # We Held a No-agenda Retreat
- (draft) 
+ 
 *Reviving a format born in 1996.* 
 
 ![[PXL_20261128_174904175.jpg]]
@@ -39,4 +39,4 @@ The weekend wouldn't have been complete without an April handstand!
 It felt wonderful to bring friends together, and to restart the Retreat process. 
 
 --- 
-This article is cross-posted on Substack [here](), Medium [here]() and LinkedIn [here](). It's also [here]() in [[Jerry's Brain|my Brain]]. 
+This article is cross-posted on LinkedIn [here](https://www.linkedin.com/pulse/we-held-no-agenda-retreat-jerry-michalski-mbd4c/). It's also [here](https://bra.in/5jQwRE) in [[Jerry's Brain|my Brain]]. 
